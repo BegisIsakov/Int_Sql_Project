@@ -89,8 +89,8 @@ Analysis of customer behavior, retention, and lifetime value for an e-commerce c
    - Concentrate retention efforts within the first 12–24 months using milestone rewards and post-purchase check-ins to reduce the ~90% multi-year churn rate
    - Set up automated behavioral triggers to flag slowing order frequency and intervene before customers hit the 6-month inactivity cutoff
    - Focus win-back ad spend specifically on lapsed high-LTV customers to maximize reactivation ROI
-   
+
 ## Technical Details
 - **Database:** PostgreSQL
-- **Analysis Tools:** PostgreSQL
+- **Analysis Tools:** PostgreSQL, DBeaver, PGadmin
 - **Visualization:** ChatGPT
